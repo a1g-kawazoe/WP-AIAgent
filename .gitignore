@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Output
+output/*.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# uv
+uv.lock

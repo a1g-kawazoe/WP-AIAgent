@@ -1,0 +1,41 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "wp-agent"
+version = "0.1.0"
+description = "BtoB ホワイトペーパー作成AIAgent - ターゲット・課題精査"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "crewai>=1.9.3,<2.0.0",
+    "pydantic>=2.0",
+    "pydantic-settings>=2.0",
+    "python-dotenv>=1.0.0",
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+wp-agent = "wp_agent.main:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/wp_agent"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.4",
+    "mypy>=1.10",
+]

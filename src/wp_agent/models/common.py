@@ -24,17 +24,17 @@ class IndustryCategory(str, Enum):
 class CompanySize(str, Enum):
     """企業規模."""
 
-    STARTUP = "スタートアップ（〜50名）"
-    SMALL = "中小企業（51〜300名）"
-    MEDIUM = "中堅企業（301〜1000名）"
-    LARGE = "大企業（1001〜5000名）"
-    ENTERPRISE = "エンタープライズ（5001名〜）"
+    STARTUP = "スタートアップ"
+    SMALL = "中小企業"
+    MEDIUM = "中堅企業"
+    LARGE = "大企業"
+    ENTERPRISE = "エンタープライズ"
 
 
 class DecisionMakerRole(str, Enum):
     """意思決定者の役職レベル."""
 
-    C_LEVEL = "経営層（CxO）"
+    C_LEVEL = "経営層"
     VP_DIRECTOR = "本部長・部長"
     MANAGER = "課長・マネージャー"
     TEAM_LEAD = "チームリーダー"

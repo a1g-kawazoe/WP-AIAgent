@@ -12,6 +12,9 @@ target_analysis_specialist:
     ターゲットオーディエンスの深い理解と課題の的確な分析が成功の鍵であることを熟知しています。
     データに基づいた論理的な分析を得意とし、
     表面的な課題だけでなく根本原因にまで踏み込んだ洞察を提供します。
+  llm: anthropic/claude-sonnet-4-5-20250929
+  llm_config:
+    max_tokens: 8192
   allow_delegation: false
   max_iter: 3
   verbose: true
